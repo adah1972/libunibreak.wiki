@@ -2,7 +2,7 @@
 
 ## Overview
 
-Libunibreak is the successor of [liblinebreak](http://vimgadgets.sourceforge.net/liblinebreak/). Yongwei Wu wrote the original liblinebreak code according to [Unicode 6.0.0 Standard Annex 14, Revision 26](http://www.unicode.org/reports/tr14/tr14-24.html), and Tom Hacohen added the implementation of the word breaking algorithm according to [Unicode 6.0.0 Standard Annex 29, Revision 17](http://www.unicode.org/reports/tr29/tr29-17.html). It is designed to be used in a generic text renderer. [FBReader](http://www.fbreader.org) is one real-world example, and you may also check some simple sample code, like [showbreak](http://vimgadgets.cvs.sourceforge.net/viewvc/vimgadgets/common/tools/showbreak/showbreak.c?view=markup) and [breaktext](http://wyw.dcweb.cn/#breaktext).
+Libunibreak is the successor of [liblinebreak](http://vimgadgets.sourceforge.net/liblinebreak/). [Yongwei Wu](http://wyw.dcweb/cn/) wrote the original liblinebreak code according to [Unicode 6.0.0 Standard Annex 14, Revision 26](http://www.unicode.org/reports/tr14/tr14-24.html), and [Tom Hacohen](http://www.stosb.com/) added the implementation of the word breaking algorithm according to [Unicode 6.0.0 Standard Annex 29, Revision 17](http://www.unicode.org/reports/tr29/tr29-17.html). It is designed to be used in a generic text renderer. [FBReader](http://www.fbreader.org) is one real-world example, and you may also check some simple sample code, like [showbreak](http://vimgadgets.cvs.sourceforge.net/viewvc/vimgadgets/common/tools/showbreak/showbreak.c?view=markup) and [breaktext](http://wyw.dcweb.cn/#breaktext).
 
 ## Download
 
