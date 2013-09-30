@@ -6,7 +6,7 @@ Libunibreak is an implementation of Unicode line and word breaking algorithms. I
 
 ## Download
 
-The latest version (1.0) of libunibreak can be download [here](https://sourceforge.net/projects/vimgadgets/files/libunibreak/1.0/), and you may want to check [What’s New](https://sourceforge.net/projects/vimgadgets/files/libunibreak/1.0/NEWS/view) if you are an existing user.
+The latest version (1.1) of libunibreak can be download [here](https://sourceforge.net/projects/vimgadgets/files/libunibreak/1.1/), and you may want to check [What’s New](https://github.com/adah1972/libunibreak/blob/master/NEWS) if you are an existing user.
 
 ## Repository Access
 
