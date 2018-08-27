@@ -2,11 +2,11 @@
 
 ## Overview
 
-Libunibreak is an implementation of Unicode line and word breaking algorithms. It is the successor of [liblinebreak](http://vimgadgets.sourceforge.net/liblinebreak/). [Yongwei Wu](http://wyw.dcweb.cn/) wrote the original liblinebreak code according to [Unicode Standard Annex 14](http://www.unicode.org/reports/tr14/tr14.html), and [Tom Hacohen](https://github.com/tasn) added the implementation of the word breaking algorithm according to [Unicode Standard Annex 29](http://www.unicode.org/reports/tr29/tr29.html). It is designed to be used in a generic text renderer. [FBReader](http://www.fbreader.org) is one real-world example, and the [Enlightenment Foundation Libraries](http://www.enlightenment.org) are another. You may also check some simple sample code, like [showbreak](http://vimgadgets.cvs.sourceforge.net/viewvc/vimgadgets/common/tools/showbreak/showbreak.c?view=markup) and [breaktext](http://wyw.dcweb.cn/#breaktext).
+Libunibreak is an implementation of Unicode line and word breaking algorithms. It is the successor of [liblinebreak](http://vimgadgets.sourceforge.net/liblinebreak/). [Yongwei Wu](http://wyw.dcweb.cn/) wrote the original liblinebreak code according to [Unicode Standard Annex 14](http://www.unicode.org/reports/tr14/tr14.html), and [Tom Hacohen](https://github.com/tasn) and [Andreas Röver](https://github.com/roever) added the implementation of the word breaking and grapheme breaking algorithms according to [Unicode Standard Annex 29](http://www.unicode.org/reports/tr29/tr29.html). It is designed to be used in a generic text renderer. [FBReader](http://www.fbreader.org) is one real-world example, and the [Enlightenment Foundation Libraries](http://www.enlightenment.org) are another. You may also check some simple sample code, like [our test code](https://github.com/adah1972/libunibreak/tree/master/tools) and [breaktext](http://wyw.dcweb.cn/#breaktext).
 
 ## Download
 
-The latest version (1.1) of libunibreak can be download [here](https://sourceforge.net/projects/vimgadgets/files/libunibreak/1.1/), and you may want to check [What’s New](https://github.com/adah1972/libunibreak/blob/master/NEWS) if you are an existing user.
+The latest version (4.0) of libunibreak can be download [here](https://github.com/adah1972/libunibreak/releases/tag/libunibreak_4_0), and you may want to check [What’s New](https://github.com/adah1972/libunibreak/blob/master/NEWS) if you are an existing user.
 
 ## Repository Access
 
