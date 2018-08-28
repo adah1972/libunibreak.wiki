@@ -58,4 +58,4 @@ There are three ways to build the library:
 
 ## Documentation
 
-Check the generated document [doc/html/linebreak_8h.html](http://vimgadgets.sourceforge.net/libunibreak/doc/html/linebreak_8h.html) and [doc/html/wordbreak_8h.html](http://vimgadgets.sourceforge.net/libunibreak/doc/html/wordbreak_8h.html) in the downloaded file for the public interfaces exposed to applications.
+Check the generated document *doc/html/linebreak\_8h.html*, *doc/html/wordbreak\_8h.html*, and *doc/html/graphemebreak\_8h.html* in the downloaded file for the public interfaces exposed to applications.
