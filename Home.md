@@ -6,7 +6,7 @@ Libunibreak is an implementation of Unicode line and word breaking algorithms. I
 
 ## Download
 
-The latest version (4.0) of libunibreak can be download [here](https://github.com/adah1972/libunibreak/releases/tag/libunibreak_4_0), and you may want to check [What’s New](https://github.com/adah1972/libunibreak/blob/master/NEWS) if you are an existing user.
+The latest version (4.1) of libunibreak can be download [here](https://github.com/adah1972/libunibreak/releases/tag/libunibreak_4_1), and you may want to check [What’s New](https://github.com/adah1972/libunibreak/blob/master/NEWS) if you are an existing user.
 
 ## Repository Access
 
